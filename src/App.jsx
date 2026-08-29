@@ -25,7 +25,7 @@ const SCENES = [
   {
     tag: "Scene 1",
     title: "Chudail Declared",
-    body: `"Chudail" aur "Dayan" bolke tujhe gussa dilana, phir jo mahabharat chhidti thi — us se badhkar entertainment kahin nahi milta.`,
+    body: `"Chudail" aur "Dayan" bolke tujhe gussa dilana( aur ishshe bhi zayada tumko chomu bol ke gussa dilana), phir jo mahabharat chhidti hai — us se badhkar entertainment kahin nahi milta.`,
     accent: COLORS.pink,
     photo: "/images/school.jpg",
   },
